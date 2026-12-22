@@ -1,0 +1,65 @@
+{
+    "$schema": "https://json-schema.org",
+    "title": "ProductDetails",
+    "description": "Schema for Woobles Crochet Kit product data",
+    "type": "object",
+    "properties": {
+      "item": {
+        "type": "string",
+        "description": "Name of the product"
+      },
+      "price_usd": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Retail price in US Dollars"
+      },
+      "rating": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 5,
+        "description": "Average customer star rating"
+      },
+      "reviews": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Total number of customer reviews"
+      },
+      "level": {
+        "type": "string",
+        "description": "Recommended skill level and age range"
+      },
+      "height_cm": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Approximate finished height in centimeters"
+      },
+      "time_hours": {
+        "type": "string",
+        "description": "Estimated completion time range in hours"
+      },
+      "included_materials": {
+        "type": "array",
+        "description": "List of materials, tools, and support included in the kit",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "password": {
+        "type": "string",
+        "description": "Password used to log in on Woobles portal"
+      }
+    },
+    "required": [
+      "item",
+      "price_usd",
+      "rating",
+      "reviews",
+      "level",
+      "height_cm",
+      "time_hours",
+      "included_materials"
+    ],
+    "additionalProperties": false
+  }
+  

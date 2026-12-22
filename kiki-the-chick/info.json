@@ -1,0 +1,22 @@
+{
+    "item": "Kiki Chick",
+    "price_usd": 30,
+    "rating": 4.7,
+    "reviews": 301,
+    "level": "Beginner (12+)",
+    "height_cm": 11.4,
+    "time_hours": "3-8",
+    "included_materials": [
+      "Video guides",
+      "Beginner yarn",
+      "Pre-started loop",
+      "Email & live support",
+      "Safety eyes",
+      "Fiberfill stuffing",
+      "Tapestry needle",
+      "Stitch markers",
+      "PDF pattern",
+      "4mm hook"
+    ],
+    "password": "chirp"
+  }
